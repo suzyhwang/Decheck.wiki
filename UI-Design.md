@@ -7,6 +7,10 @@
 <details>
    <summary>웹 디자인</summary>
 
+<h2>랜딩페이지</h2>
+
+![image](https://user-images.githubusercontent.com/82765407/142757434-c9702217-5677-445a-841e-5649b3987bad.png)
+
 <h2>로그인</h2>
 
 ![image](https://user-images.githubusercontent.com/82765407/142735465-7f861f83-7925-42f6-bce2-d39dfdd68626.png)
