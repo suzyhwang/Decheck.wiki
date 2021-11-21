@@ -38,6 +38,14 @@
 
 ![image](https://user-images.githubusercontent.com/82765407/142735625-221f8caa-8334-4333-9525-f1c3817d0b8f.png)
 
+<h2>마이페이지 - 회원 정보 수정</h2>
+
+![image](https://user-images.githubusercontent.com/82765407/142757493-fc4a4d68-3e79-4ed4-b83b-f1c96560c064.png)
+
+<h2>마이페이지 - 회원 탈퇴 모달</h2>
+
+![image](https://user-images.githubusercontent.com/82765407/142757517-c1838dbe-c300-4c4e-af7e-3cbf54456375.png)
+
 
 
 
