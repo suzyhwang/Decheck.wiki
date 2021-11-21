@@ -9,7 +9,7 @@
 
 <h2>랜딩페이지</h2>
 
-![image](https://user-images.githubusercontent.com/82765407/142757434-c9702217-5677-445a-841e-5649b3987bad.png)
+![image](https://user-images.githubusercontent.com/82765407/142757821-3da13f31-4735-49a6-8049-a4b4f423281e.png)
 
 <h2>로그인</h2>
 
