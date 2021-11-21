@@ -53,7 +53,9 @@
 
 <details>
     <summary>모바일 디자인</summary>
-준비중입니다.
+
+
+### 🛠  준비중입니다.  
 
 
 </details>
