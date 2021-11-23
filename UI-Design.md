@@ -66,5 +66,9 @@
 
 <Img src="https://user-images.githubusercontent.com/82765407/142963128-e3ba011c-ecf5-4e6f-be56-e4f0cbd7c96d.png" width="40%" height="10%">
 
+<h2>메인페이지</h2>
+
+<Img src="https://user-images.githubusercontent.com/82765407/142985711-a5182f3b-7199-47f5-ae9f-fd683ad9b8fd.png" width="40%" height="10%">
+
 
 </details>
