@@ -70,5 +70,8 @@
 
 <Img src="https://user-images.githubusercontent.com/82765407/142985711-a5182f3b-7199-47f5-ae9f-fd683ad9b8fd.png" width="40%" height="10%">
 
+<h2>메인페이지 - 오늘의 할일이 있을 때</h2>
+
+<Img src="https://user-images.githubusercontent.com/82765407/142986620-ca1393f2-48ac-46ef-ae43-cfbbedbc1dd7.png" width="40%" height="10%">
 
 </details>
