@@ -60,7 +60,7 @@
 
 <h2>로그인</h2>
 
-<Img src="https://user-images.githubusercontent.com/82765407/142963093-b27391b4-196e-46c1-8ebc-9f1ab5f4e56c.png" width="40%" height="10%">
+<Img src="https://user-images.githubusercontent.com/82765407/142983239-6db24ad8-75bc-4a41-b767-da73f1bfe22a.png" width="40%" height="10%">
 
 <h2>회원가입</h2>
 
