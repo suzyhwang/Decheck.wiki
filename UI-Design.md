@@ -32,19 +32,19 @@
 
 <h2>마이페이지 - 일주일 그래프</h2>
 
-![image](https://user-images.githubusercontent.com/82765407/142735594-99d844ad-e4ce-44e2-9473-1ae52785247b.png)
+![image](https://user-images.githubusercontent.com/82765407/144459960-3d08df64-453c-4961-8df0-8f92b1ff57b1.png)
 
 <h2>마이페이지 - 이번달 그래프</h2>
 
-![image](https://user-images.githubusercontent.com/82765407/142735625-221f8caa-8334-4333-9525-f1c3817d0b8f.png)
+![image](https://user-images.githubusercontent.com/82765407/144459979-2c58795c-11b3-4dde-b092-53cfc867716e.png)
 
 <h2>마이페이지 - 회원 정보 수정</h2>
 
-![image](https://user-images.githubusercontent.com/82765407/142757493-fc4a4d68-3e79-4ed4-b83b-f1c96560c064.png)
+![image](https://user-images.githubusercontent.com/82765407/144460008-4ae36705-40c1-41a9-bdd5-c0651d9aaa0d.png)
 
 <h2>마이페이지 - 회원 탈퇴 모달</h2>
 
-![image](https://user-images.githubusercontent.com/82765407/142757517-c1838dbe-c300-4c4e-af7e-3cbf54456375.png)
+![image](https://user-images.githubusercontent.com/82765407/144460028-0408049b-5a08-4205-a9b5-b50521fa3540.png)
 
 
 
